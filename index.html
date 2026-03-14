@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Heart Disease Analysis</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f7fb;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+}
+
+.hero-text{
+width:45%;
+}
+
+.hero-text h1{
+font-size:42px;
+color:#1c2b4a;
+}
+
+.hero-text button{
+padding:12px 25px;
+border:none;
+background:#4a6cf7;
+color:white;
+border-radius:5px;
+cursor:pointer;
+margin-top:20px;
+}
+
+.hero-img{
+width:45%;
+}
+
+.hero-img img{
+width:100%;
+}
+
+/* ABOUT */
+
+.about{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px 80px;
+background:white;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+padding:80px;
+text-align:center;
+}
+
+/* STORY */
+
+.story{
+padding:80px;
+text-align:center;
+background:white;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px;
+text-align:center;
+}
+
+/* FOOTER */
+
+.footer{
+background:#1c2b4a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+<h3>Welcome</h3>
+
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#story">Story</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+
+
+<!-- HERO SECTION -->
+
+<div id="home" class="hero">
+
+<div class="hero-text">
+<h1>Heart Disease Analysis</h1>
+
+<button onclick="document.getElementById('dashboard').scrollIntoView();">
+Get Started
+</button>
+
+</div>
+
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?q=80&w=847&auto=format&fit=crop&ixlib=rb-4.1.0">
+</div>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<div id="about" class="about">
+
+<div class="about-text">
+
+<h2>About Heart Disease</h2>
+
+<p>
+Heart disease is a group of disorders that affect the heart and blood vessels, and it is one of the leading causes of death worldwide. It includes conditions such as coronary artery disease, heart attacks, and heart failure. Heart disease can develop due to several risk factors, including high blood pressure, high cholesterol, smoking, obesity, physical inactivity, unhealthy diet, and excessive alcohol consumption. Age, genetics, and certain medical conditions like diabetes can also increase the risk. Early detection and lifestyle changes such as regular exercise, balanced nutrition, and avoiding tobacco can significantly reduce the chances of developing heart disease. In recent years, data analysis and visualization techniques have helped researchers and healthcare professionals better understand patterns and risk factors associated with heart disease, enabling more effective prevention and treatment strategies.
+</p>
+
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" class="dashboard">
+
+<h2>Interactive Tableau Dashboard</h2>
+
+<div class='tableauPlaceholder' id='viz1773487523790' style='position: relative'>
+
+<object class='tableauViz' style='display:none;'>
+
+<param name='host_url' value='https://public.tableau.com/' />
+<param name='embed_code_version' value='3' />
+<param name='name' value='HeartDiseaseAnalysisDashboard_17734851175940/Dashboard1' />
+<param name='tabs' value='no' />
+<param name='toolbar' value='yes' />
+
+</object>
+
+</div>
+
+</div>
+
+
+<!-- STORY -->
+
+<div id="story" class="story">
+
+<h2>Data Story</h2>
+
+<p>
+This dashboard helps analyze heart disease patterns by gender, age group,
+BMI, diabetes and stroke cases. Interactive charts allow users to explore
+health risk factors and understand trends in cardiovascular diseases.
+</p>
+
+</div>
+
+
+<!-- CONTACT -->
+
+<div id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: heartanalysisproject@gmail.com</p>
+
+</div>
+
+
+<script type='text/javascript'>
+
+var divElement = document.getElementById('viz1773487523790');
+var vizElement = divElement.getElementsByTagName('object')[0];
+
+vizElement.style.width='100%';
+vizElement.style.height='800px';
+
+var scriptElement = document.createElement('script');
+scriptElement.src='https://public.tableau.com/javascripts/api/viz_v1.js';
+
+vizElement.parentNode.insertBefore(scriptElement, vizElement);
+
+</script>
+
+
+<div class="footer">
+<p>© 2026 Heart Disease Analysis Project</p>
+</div>
+
+</body>
+</html>
